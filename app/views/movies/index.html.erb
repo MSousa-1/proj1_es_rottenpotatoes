@@ -1,0 +1,22 @@
+<h1>Filmes</h1>
+
+<table class="table table-striped col-md-12" id="movies">
+  <thead>
+    <tr>
+      <th>Titulo</th>
+      <th>Classificação</th>
+      <th>Lançamento</th>
+      <th>Informações</th>
+    </tr>
+  </thead>
+  <tbody>
+    <% @movies.each do |movie| %>
+      <tr>
+        <td><%= movie.title %></td>
+        <td><%= movie.rating %></td>
+        <td><%= movie.release_date.strftime("%Y-%m-%d") %></td>
+        <td><%= link_to "More about #{movie.title}", '#' %></td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>
