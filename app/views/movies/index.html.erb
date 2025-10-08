@@ -4,6 +4,9 @@
     <thead>
     <tr>
         <th class="<%= 'hilite' if @sort_column == 'title' %>">
+        <%= link_to 'Add new movie', new_movie_path, class: 'btn btn-primary' %>
+        <%= link_to 'Edit', edit_movie_path(@movie), class: 'btn btn-info' %>
+        <%= link_to 'Delete', movie_path(@movie), method: :delete, data: { confirm: 'Are you sure?' }, class: 'btn btn-danger' %>
         <%= link_to 'Movie Title', movies_path(:sort => 'title'), :id => 'title_header' %>
         </th>
         <th>Rating</th>
@@ -19,7 +22,7 @@
         <td><%= movie.title %></td>
         <td><%= movie.rating %></td>
         <td><%= movie.release_date.strftime("%Y-%m-%d") %></td>
-        <td><%= link_to "More about #{movie.title}", '#' %></td>
+        <td><%= link_to "More about #{@movie.title}", movie_path(movie) %></td>
       </tr>
     <% end %>
   </tbody>
