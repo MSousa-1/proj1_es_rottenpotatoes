@@ -1,5 +1,5 @@
-# rotten_potatoes_v1
- Aplicação web desenvolvida em Ruby on Rails como uma implementação prática do exemplo "Rotten Tomatoes"
+# Rotten_potatoes_v1
+ Aplicação web desenvolvida em Ruby on Rails como uma implementação prática do exemplo "Rotten Potatoes"
 
  O objetivo principal é demonstrar os conceitos fundamentais do framework Rails, incluindo a arquitetura MVC, roteamento RESTful e a interação com o banco de dados através do ActiveRecord para realizar operações de CRUD (Create, Read, Update, Delete) em um recurso de filmes.
 
@@ -66,12 +66,12 @@ Clone o repositório:
 
 Bash
 
-git clone https://github.com/seu-usuario/rotten_potatoes_clone.git
+git clone https://github.com/seu-usuario/proj1_es_rottenpotatoes.git
 Navegue até o diretório do projeto:
 
 Bash
 
-cd rotten_potatoes_clone
+cd proj1_es_rottenpotatoes_clone
 Instale as dependências (gems):
 
 Bash
@@ -81,8 +81,12 @@ Crie e prepare o banco de dados:
 Este comando irá executar as migrations para criar as tabelas necessárias. 
 
 Bash
-
 rails db:migrate
+
+Bash
+Execute o seed
+rails db:seed
+
 Inicie o servidor Rails:
 
 Bash
